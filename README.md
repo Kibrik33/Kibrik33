@@ -3,7 +3,7 @@
 Здесь собраны мои лабораторные работы по программированию на языке **C**.
 
 <p align="center">
-  <img src="https://giphy.com" width="420" alt="Программирование на C">
+  <<img width="800" height="755" alt="image" src="https://github.com/user-attachments/assets/f79d6da3-28a5-44ca-8d0f-ce311bc09b22" />
 </p>
 
 ## 📂 Мои лабораторные работы
