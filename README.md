@@ -1,16 +1,13 @@
-## Hi there 👋
+# Привет! Я Кирилл 👋
 
-<!--
-**Kibrik33/Kibrik33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Здесь собраны мои лабораторные работы по программированию на языке **C**.
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://giphy.com" width="420" alt="Программирование на C">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Мои лабораторные работы
+
+* **[Лабораторная работа №9 (repoLABA9)](https://github.com)** — индивидуальная лабораторная работа.
+* **[Лабораторная работа №10 (repoSemenovAndDerevyankin)](https://github.com)** — совместная лабораторная работа, выполненная в паре с одногруппником.
+
